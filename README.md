@@ -38,7 +38,7 @@ Interested in:
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,arch,linux&perline=5" />
+  <img src="https://skillicons.dev/icons?i=c,python,arch,linux&perline=5" />
 </p>
 
 ---
